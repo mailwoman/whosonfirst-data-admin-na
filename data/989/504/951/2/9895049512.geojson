@@ -9,6 +9,18 @@
     "geom:bbox":"17.79665,-25.06708,17.79665,-25.06708",
     "geom:latitude":-25.06708,
     "geom:longitude":17.79665,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"KraansPlaas",
+    "gn:country_code":"NA",
+    "gn:dem":1059,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12538031,
+    "gn:latitude":-25.06708,
+    "gn:longitude":17.79665,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Kraans Plaas",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170191 (Gibeon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12538031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12538031"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049512,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kraans Plaas",
     "wof:parent_id":421170191,
     "wof:placetype":"locality",

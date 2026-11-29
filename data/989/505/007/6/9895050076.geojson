@@ -9,6 +9,18 @@
     "geom:bbox":"19.79808,-17.90999,19.79808,-17.90999",
     "geom:latitude":-17.90999,
     "geom:longitude":19.79808,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Kehemu",
+    "gn:country_code":"NA",
+    "gn:dem":1094,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12948054,
+    "gn:latitude":-17.90999,
+    "gn:longitude":19.79808,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kehemu",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785189 (Rundu Rural East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12948054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12948054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050076,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kehemu",
     "wof:parent_id":1108785189,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.8927,-17.97998,15.8927,-17.97998",
     "geom:latitude":-17.97998,
     "geom:longitude":15.8927,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Amaleka",
+    "gn:country_code":"NA",
+    "gn:dem":1083,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908142,
+    "gn:latitude":-17.97998,
+    "gn:longitude":15.8927,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Amaleka",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183085 (Uukwiyu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908142"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049871,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Amaleka",
     "wof:parent_id":421183085,
     "wof:placetype":"locality",

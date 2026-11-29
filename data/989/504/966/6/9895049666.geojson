@@ -9,6 +9,18 @@
     "geom:bbox":"18.9095,-19.2203,18.9095,-19.2203",
     "geom:latitude":-19.2203,
     "geom:longitude":18.9095,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Aandster",
+    "gn:country_code":"NA",
+    "gn:dem":1191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12791518,
+    "gn:latitude":-19.2203,
+    "gn:longitude":18.9095,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Aandster",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186171 (Grootfontein), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12791518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12791518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049666,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Aandster",
     "wof:parent_id":421186171,
     "wof:placetype":"locality",

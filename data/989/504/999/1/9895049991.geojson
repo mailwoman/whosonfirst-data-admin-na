@@ -9,6 +9,18 @@
     "geom:bbox":"15.10441,-17.80392,15.10441,-17.80392",
     "geom:latitude":-17.80392,
     "geom:longitude":15.10441,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"OkathiturKiimona",
+    "gn:country_code":"NA",
+    "gn:dem":1092,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908278,
+    "gn:latitude":-17.80392,
+    "gn:longitude":15.10441,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Okathitur Kiimona",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785117 (Ogongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908278: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908278"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049991,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okathitur Kiimona",
     "wof:parent_id":1108785117,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"14.68589,-20.72854,14.68589,-20.72854",
     "geom:latitude":-20.72854,
     "geom:longitude":14.68589,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Khosapos",
+    "gn:country_code":"NA",
+    "gn:dem":765,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12784392,
+    "gn:latitude":-20.72854,
+    "gn:longitude":14.68589,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Khosapos",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202645 (Khorixas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12784392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12784392"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049640,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Khosapos",
     "wof:parent_id":421202645,
     "wof:placetype":"locality",

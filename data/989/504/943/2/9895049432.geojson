@@ -9,6 +9,18 @@
     "geom:bbox":"15.94507,-17.65861,15.94507,-17.65861",
     "geom:latitude":-17.65861,
     "geom:longitude":15.94507,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Ondeihaluka",
+    "gn:country_code":"NA",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12324158,
+    "gn:latitude":-17.65861,
+    "gn:longitude":15.94507,
+    "gn:modification_date":"2021-09-16",
+    "gn:name":"Ondeihaluka",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785145 (Omulonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324158"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049432,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ondeihaluka",
     "wof:parent_id":1108785145,
     "wof:placetype":"locality",

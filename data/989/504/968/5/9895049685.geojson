@@ -9,6 +9,18 @@
     "geom:bbox":"14.39751,-19.80024,14.39751,-19.80024",
     "geom:latitude":-19.80024,
     "geom:longitude":14.39751,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Estorff",
+    "gn:country_code":"NA",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12814666,
+    "gn:latitude":-19.80024,
+    "gn:longitude":14.39751,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Estorff",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421204099 (Sesfontein), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12814666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12814666"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049685,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Estorff",
     "wof:parent_id":421204099,
     "wof:placetype":"locality",

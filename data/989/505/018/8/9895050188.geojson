@@ -9,6 +9,18 @@
     "geom:bbox":"24.86567,-17.55542,24.86567,-17.55542",
     "geom:latitude":-17.55542,
     "geom:longitude":24.86567,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Namiyundu",
+    "gn:country_code":"NA",
+    "gn:dem":908,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095726,
+    "gn:latitude":-17.55542,
+    "gn:longitude":24.86567,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Namiyundu",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095726"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050188,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Namiyundu",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

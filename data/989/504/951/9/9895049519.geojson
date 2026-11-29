@@ -9,6 +9,18 @@
     "geom:bbox":"17.95051,-24.53781,17.95051,-24.53781",
     "geom:latitude":-24.53781,
     "geom:longitude":17.95051,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Shed",
+    "gn:country_code":"NA",
+    "gn:dem":1097,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12538071,
+    "gn:latitude":-24.53781,
+    "gn:longitude":17.95051,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Shed",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186223 (Mariental Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12538071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12538071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049519,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Shed",
     "wof:parent_id":421186223,
     "wof:placetype":"locality",

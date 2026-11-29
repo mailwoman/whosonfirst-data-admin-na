@@ -9,6 +9,18 @@
     "geom:bbox":"16.32948,-18.45413,16.32948,-18.45413",
     "geom:latitude":-18.45413,
     "geom:longitude":16.32948,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Onanke",
+    "gn:country_code":"NA",
+    "gn:dem":1078,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908442,
+    "gn:latitude":-18.45413,
+    "gn:longitude":16.32948,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Onanke",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785149 (Omuntele), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050016,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Onanke",
     "wof:parent_id":1108785149,
     "wof:placetype":"locality",

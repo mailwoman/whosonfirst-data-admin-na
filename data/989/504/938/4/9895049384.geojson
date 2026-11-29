@@ -9,6 +9,18 @@
     "geom:bbox":"17.72799,-26.63588,17.72799,-26.63588",
     "geom:latitude":-26.63588,
     "geom:longitude":17.72799,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Kobobieb",
+    "gn:country_code":"NA",
+    "gn:dem":782,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3356071,
+    "gn:latitude":-26.63588,
+    "gn:longitude":17.72799,
+    "gn:modification_date":"2023-05-11",
+    "gn:name":"Kobobieb",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175621 (Berseba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3356071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3356071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049384,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kobobieb",
     "wof:parent_id":421175621,
     "wof:placetype":"locality",

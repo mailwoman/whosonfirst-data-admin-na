@@ -9,6 +9,18 @@
     "geom:bbox":"15.42863,-18.13722,15.42863,-18.13722",
     "geom:latitude":-18.13722,
     "geom:longitude":15.42863,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Omambuku",
+    "gn:country_code":"NA",
+    "gn:dem":1080,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354553,
+    "gn:latitude":-18.13722,
+    "gn:longitude":15.42863,
+    "gn:modification_date":"2024-05-14",
+    "gn:name":"Omambuku",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785179 (Otamanzi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354553: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354553"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049374,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Omambuku",
     "wof:parent_id":1108785179,
     "wof:placetype":"locality",

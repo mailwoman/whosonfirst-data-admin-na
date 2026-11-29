@@ -9,6 +9,18 @@
     "geom:bbox":"14.44603,-20.32491,14.44603,-20.32491",
     "geom:latitude":-20.32491,
     "geom:longitude":14.44603,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Boesmanspan",
+    "gn:country_code":"NA",
+    "gn:dem":765,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12784362,
+    "gn:latitude":-20.32491,
+    "gn:longitude":14.44603,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Boesmanspan",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202645 (Khorixas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12784362: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12784362"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049637,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Boesmanspan",
     "wof:parent_id":421202645,
     "wof:placetype":"locality",

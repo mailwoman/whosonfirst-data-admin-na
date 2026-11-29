@@ -9,6 +9,18 @@
     "geom:bbox":"18.15559,-17.70006,18.15559,-17.70006",
     "geom:latitude":-17.70006,
     "geom:longitude":18.15559,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Nukoka",
+    "gn:country_code":"NA",
+    "gn:dem":1132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12948062,
+    "gn:latitude":-17.70006,
+    "gn:longitude":18.15559,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Nukoka",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785113 (Mpungu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12948062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12948062"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050081,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Nukoka",
     "wof:parent_id":1108785113,
     "wof:placetype":"locality",

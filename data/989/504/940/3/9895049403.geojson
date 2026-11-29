@@ -9,6 +9,18 @@
     "geom:bbox":"13.70514,-17.81368,13.70514,-17.81368",
     "geom:latitude":-17.81368,
     "geom:longitude":13.70514,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Okandaurie",
+    "gn:country_code":"NA",
+    "gn:dem":1279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156431,
+    "gn:latitude":-17.81368,
+    "gn:longitude":13.70514,
+    "gn:modification_date":"2020-04-21",
+    "gn:name":"Okandaurie",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170307 (Epupa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156431"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049403,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okandaurie",
     "wof:parent_id":421170307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"19.1835,-18.52515,19.1835,-18.52515",
     "geom:latitude":-18.52515,
     "geom:longitude":19.1835,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Katjinakatji",
+    "gn:country_code":"NA",
+    "gn:dem":1170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949518,
+    "gn:latitude":-18.52515,
+    "gn:longitude":19.1835,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Katjinakatji",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785091 (Kahenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050104,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Katjinakatji",
     "wof:parent_id":1108785091,
     "wof:placetype":"locality",

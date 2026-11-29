@@ -9,6 +9,18 @@
     "geom:bbox":"18.87195,-17.8709,18.87195,-17.8709",
     "geom:latitude":-17.8709,
     "geom:longitude":18.87195,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Mutjokotjo",
+    "gn:country_code":"NA",
+    "gn:dem":1088,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12948052,
+    "gn:latitude":-17.8709,
+    "gn:longitude":18.87195,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Mutjokotjo",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785091 (Kahenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12948052: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12948052"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050074,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Mutjokotjo",
     "wof:parent_id":1108785091,
     "wof:placetype":"locality",

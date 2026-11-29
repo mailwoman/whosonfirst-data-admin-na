@@ -9,6 +9,18 @@
     "geom:bbox":"24.40927,-17.63061,24.40927,-17.63061",
     "geom:latitude":-17.63061,
     "geom:longitude":24.40927,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Mubiza",
+    "gn:country_code":"NA",
+    "gn:dem":915,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095742,
+    "gn:latitude":-17.63061,
+    "gn:longitude":24.40927,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Mubiza",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199941 (Katima Muliro Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095742: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095742"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050197,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Mubiza",
     "wof:parent_id":421199941,
     "wof:placetype":"locality",

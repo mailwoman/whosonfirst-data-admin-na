@@ -9,6 +9,18 @@
     "geom:bbox":"15.72623,-17.73323,15.72623,-17.73323",
     "geom:latitude":-17.73323,
     "geom:longitude":15.72623,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Okatana",
+    "gn:country_code":"NA",
+    "gn:dem":1088,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354759,
+    "gn:latitude":-17.73323,
+    "gn:longitude":15.72623,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Okatana",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785133 (Okatana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354759: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354759"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049378,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okatana",
     "wof:parent_id":1108785133,
     "wof:placetype":"locality",

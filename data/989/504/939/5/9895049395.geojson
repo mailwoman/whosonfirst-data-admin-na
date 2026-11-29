@@ -9,6 +9,18 @@
     "geom:bbox":"19.20419,-22.76344,19.20419,-22.76344",
     "geom:latitude":-22.76344,
     "geom:longitude":19.20419,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Ben-Hur",
+    "gn:country_code":"NA",
+    "gn:dem":1415,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3358446,
+    "gn:latitude":-22.76344,
+    "gn:longitude":19.20419,
+    "gn:modification_date":"2023-12-11",
+    "gn:name":"Ben-Hur",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175607 (Kalahari), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3358446: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3358446"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049395,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ben-Hur",
     "wof:parent_id":421175607,
     "wof:placetype":"locality",

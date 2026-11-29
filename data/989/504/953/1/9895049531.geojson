@@ -9,6 +9,18 @@
     "geom:bbox":"14.02618,-17.98586,14.02618,-17.98586",
     "geom:latitude":-17.98586,
     "geom:longitude":14.02618,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Otjirumbu",
+    "gn:country_code":"NA",
+    "gn:dem":1288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557049,
+    "gn:latitude":-17.98586,
+    "gn:longitude":14.02618,
+    "gn:modification_date":"2023-08-17",
+    "gn:name":"Otjirumbu",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170307 (Epupa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557049"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049531,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Otjirumbu",
     "wof:parent_id":421170307,
     "wof:placetype":"locality",

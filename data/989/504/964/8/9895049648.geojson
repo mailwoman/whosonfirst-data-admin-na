@@ -9,6 +9,18 @@
     "geom:bbox":"14.83642,-20.76023,14.83642,-20.76023",
     "geom:latitude":-20.76023,
     "geom:longitude":14.83642,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"HouMoed",
+    "gn:country_code":"NA",
+    "gn:dem":901,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12784420,
+    "gn:latitude":-20.76023,
+    "gn:longitude":14.83642,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Hou Moed",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202645 (Khorixas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12784420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12784420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049648,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Hou Moed",
     "wof:parent_id":421202645,
     "wof:placetype":"locality",

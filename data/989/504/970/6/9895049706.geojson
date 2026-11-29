@@ -9,6 +9,18 @@
     "geom:bbox":"20.05701,-18.02031,20.05701,-18.02031",
     "geom:latitude":-18.02031,
     "geom:longitude":20.05701,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Juru",
+    "gn:country_code":"NA",
+    "gn:dem":1085,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12905126,
+    "gn:latitude":-18.02031,
+    "gn:longitude":20.05701,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Juru",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785109 (Mashare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12905126: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12905126"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049706,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Juru",
     "wof:parent_id":1108785109,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"18.15385,-25.00907,18.15385,-25.00907",
     "geom:latitude":-25.00907,
     "geom:longitude":18.15385,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Kriess",
+    "gn:country_code":"NA",
+    "gn:dem":1181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12537927,
+    "gn:latitude":-25.00907,
+    "gn:longitude":18.15385,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Kriess",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170191 (Gibeon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12537927: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12537927"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049506,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kriess",
     "wof:parent_id":421170191,
     "wof:placetype":"locality",

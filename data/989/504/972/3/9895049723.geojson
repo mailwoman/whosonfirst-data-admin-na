@@ -9,6 +9,18 @@
     "geom:bbox":"14.60958,-17.61505,14.60958,-17.61505",
     "geom:latitude":-17.61505,
     "geom:longitude":14.60958,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Elilyafongaya",
+    "gn:country_code":"NA",
+    "gn:dem":1108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907974,
+    "gn:latitude":-17.61505,
+    "gn:longitude":14.60958,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Elilyafongaya",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785157 (Onesi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907974"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049723,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Elilyafongaya",
     "wof:parent_id":1108785157,
     "wof:placetype":"locality",

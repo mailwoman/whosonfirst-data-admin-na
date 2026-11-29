@@ -9,6 +9,18 @@
     "geom:bbox":"15.70251,-17.75389,15.70251,-17.75389",
     "geom:latitude":-17.75389,
     "geom:longitude":15.70251,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Ompumbu",
+    "gn:country_code":"NA",
+    "gn:dem":1084,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908074,
+    "gn:latitude":-17.75389,
+    "gn:longitude":15.70251,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ompumbu",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785171 (Oshakati West), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908074: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908074"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049812,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ompumbu",
     "wof:parent_id":1108785171,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.56531,-17.4494,15.56531,-17.4494",
     "geom:latitude":-17.4494,
     "geom:longitude":15.56531,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Eengwena",
+    "gn:country_code":"NA",
+    "gn:dem":1087,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908202,
+    "gn:latitude":-17.4494,
+    "gn:longitude":15.56531,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Eengwena",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785161 (Ongenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908202: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908202"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049928,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Eengwena",
     "wof:parent_id":1108785161,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"20.15241,-21.92751,20.15241,-21.92751",
     "geom:latitude":-21.92751,
     "geom:longitude":20.15241,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"KappieAlleen",
+    "gn:country_code":"NA",
+    "gn:dem":1282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037559,
+    "gn:latitude":-21.92751,
+    "gn:longitude":20.15241,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Kappie Alleen",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785183 (Otjombinde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037559"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050134,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kappie Alleen",
     "wof:parent_id":1108785183,
     "wof:placetype":"locality",

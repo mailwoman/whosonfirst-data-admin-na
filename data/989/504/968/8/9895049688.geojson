@@ -9,6 +9,18 @@
     "geom:bbox":"14.00583,-18.20092,14.00583,-18.20092",
     "geom:latitude":-18.20092,
     "geom:longitude":14.00583,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Otjerunda",
+    "gn:country_code":"NA",
+    "gn:dem":1498,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12814714,
+    "gn:latitude":-18.20092,
+    "gn:longitude":14.00583,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Otjerunda",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186343 (Opuwo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12814714: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12814714"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049688,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Otjerunda",
     "wof:parent_id":421186343,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"17.40817,-25.66637,17.40817,-25.66637",
     "geom:latitude":-25.66637,
     "geom:longitude":17.40817,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Kutenhuas",
+    "gn:country_code":"NA",
+    "gn:dem":1178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12556508,
+    "gn:latitude":-25.66637,
+    "gn:longitude":17.40817,
+    "gn:modification_date":"2023-08-16",
+    "gn:name":"Kutenhuas",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175621 (Berseba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12556508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12556508"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049529,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kutenhuas",
     "wof:parent_id":421175621,
     "wof:placetype":"locality",

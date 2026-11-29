@@ -9,6 +9,18 @@
     "geom:bbox":"19.31332,-18.10792,19.31332,-18.10792",
     "geom:latitude":-18.10792,
     "geom:longitude":19.31332,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Ncara",
+    "gn:country_code":"NA",
+    "gn:dem":1143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949533,
+    "gn:latitude":-18.10792,
+    "gn:longitude":19.31332,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Ncara",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785095 (Kapako), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949533"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050111,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ncara",
     "wof:parent_id":1108785095,
     "wof:placetype":"locality",

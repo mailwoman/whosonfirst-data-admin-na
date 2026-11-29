@@ -9,6 +9,18 @@
     "geom:bbox":"25.05318,-17.80451,25.05318,-17.80451",
     "geom:latitude":-17.80451,
     "geom:longitude":25.05318,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Silimbane",
+    "gn:country_code":"NA",
+    "gn:dem":731,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095688,
+    "gn:latitude":-17.80451,
+    "gn:longitude":25.05318,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Silimbane",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095688: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095688"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050161,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Silimbane",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

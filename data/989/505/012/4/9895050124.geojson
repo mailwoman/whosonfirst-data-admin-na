@@ -9,6 +9,18 @@
     "geom:bbox":"23.41922,-17.655,23.41922,-17.655",
     "geom:latitude":-17.655,
     "geom:longitude":23.41922,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Izwi",
+    "gn:country_code":"NA",
+    "gn:dem":956,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037544,
+    "gn:latitude":-17.655,
+    "gn:longitude":23.41922,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Izwi",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175609 (Kongola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037544: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037544"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050124,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Izwi",
     "wof:parent_id":421175609,
     "wof:placetype":"locality",

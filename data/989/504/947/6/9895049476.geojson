@@ -9,6 +9,18 @@
     "geom:bbox":"15.18659,-26.65586,15.18659,-26.65586",
     "geom:latitude":-26.65586,
     "geom:longitude":15.18659,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Donkerhoek",
+    "gn:country_code":"NA",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12530683,
+    "gn:latitude":-26.65586,
+    "gn:longitude":15.18659,
+    "gn:modification_date":"2023-05-13",
+    "gn:name":"Donkerhoek",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421200829 (Luderitz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12530683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12530683"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049476,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Donkerhoek",
     "wof:parent_id":421200829,
     "wof:placetype":"locality",

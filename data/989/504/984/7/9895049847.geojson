@@ -9,6 +9,18 @@
     "geom:bbox":"15.17455,-17.77489,15.17455,-17.77489",
     "geom:latitude":-17.77489,
     "geom:longitude":15.17455,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Olunkavu",
+    "gn:country_code":"NA",
+    "gn:dem":1078,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908111,
+    "gn:latitude":-17.77489,
+    "gn:longitude":15.17455,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Olunkavu",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785117 (Ogongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908111"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049847,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Olunkavu",
     "wof:parent_id":1108785117,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"14.69939,-20.48081,14.69939,-20.48081",
     "geom:latitude":-20.48081,
     "geom:longitude":14.69939,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Florida",
+    "gn:country_code":"NA",
+    "gn:dem":768,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12784444,
+    "gn:latitude":-20.48081,
+    "gn:longitude":14.69939,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Florida",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202645 (Khorixas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12784444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12784444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049652,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Florida",
     "wof:parent_id":421202645,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.88402,-17.91733,15.88402,-17.91733",
     "geom:latitude":-17.91733,
     "geom:longitude":15.88402,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Oshekasheka",
+    "gn:country_code":"NA",
+    "gn:dem":1086,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908184,
+    "gn:latitude":-17.91733,
+    "gn:longitude":15.88402,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Oshekasheka",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785153 (Ondangwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049911,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oshekasheka",
     "wof:parent_id":1108785153,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"24.83202,-17.59734,24.83202,-17.59734",
     "geom:latitude":-17.59734,
     "geom:longitude":24.83202,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Nakabolela",
+    "gn:country_code":"NA",
+    "gn:dem":766,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095734,
+    "gn:latitude":-17.59734,
+    "gn:longitude":24.83202,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Nakabolela",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095734"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050193,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Nakabolela",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

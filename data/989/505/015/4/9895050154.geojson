@@ -9,6 +9,18 @@
     "geom:bbox":"20.23069,-21.84433,20.23069,-21.84433",
     "geom:latitude":-21.84433,
     "geom:longitude":20.23069,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Helena",
+    "gn:country_code":"NA",
+    "gn:dem":1262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037579,
+    "gn:latitude":-21.84433,
+    "gn:longitude":20.23069,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Helena",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785183 (Otjombinde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037579"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050154,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Helena",
     "wof:parent_id":1108785183,
     "wof:placetype":"locality",

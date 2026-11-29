@@ -9,6 +9,18 @@
     "geom:bbox":"18.47873,-27.86182,18.47873,-27.86182",
     "geom:latitude":-27.86182,
     "geom:longitude":18.47873,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Rola",
+    "gn:country_code":"NA",
+    "gn:dem":997,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12520609,
+    "gn:latitude":-27.86182,
+    "gn:longitude":18.47873,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Rola",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12520609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12520609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049449,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Rola",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

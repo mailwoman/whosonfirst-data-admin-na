@@ -9,6 +9,18 @@
     "geom:bbox":"13.25628,-17.45337,13.25628,-17.45337",
     "geom:latitude":-17.45337,
     "geom:longitude":13.25628,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Omuhongo",
+    "gn:country_code":"NA",
+    "gn:dem":1107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12167199,
+    "gn:latitude":-17.45337,
+    "gn:longitude":13.25628,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Omuhongo",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170307 (Epupa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12167199: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12167199"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049405,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Omuhongo",
     "wof:parent_id":421170307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"16.47202,-20.42223,16.47202,-20.42223",
     "geom:latitude":-20.42223,
     "geom:longitude":16.47202,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Omatjenne",
+    "gn:country_code":"NA",
+    "gn:dem":1403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12770100,
+    "gn:latitude":-20.42223,
+    "gn:longitude":16.47202,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Omatjenne",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186163 (Otjiwarongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12770100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12770100"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049624,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Omatjenne",
     "wof:parent_id":421186163,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"21.42903,-18.1312,21.42903,-18.1312",
     "geom:latitude":-18.1312,
     "geom:longitude":21.42903,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Kavitji",
+    "gn:country_code":"NA",
+    "gn:dem":1045,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12946893,
+    "gn:latitude":-18.1312,
+    "gn:longitude":21.42903,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kavitji",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186541 (Mukwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12946893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12946893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050044,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kavitji",
     "wof:parent_id":421186541,
     "wof:placetype":"locality",

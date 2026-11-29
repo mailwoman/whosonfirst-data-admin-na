@@ -9,6 +9,18 @@
     "geom:bbox":"24.84332,-17.76059,24.84332,-17.76059",
     "geom:latitude":-17.76059,
     "geom:longitude":24.84332,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Saisai",
+    "gn:country_code":"NA",
+    "gn:dem":804,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095725,
+    "gn:latitude":-17.76059,
+    "gn:longitude":24.84332,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Saisai",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095725: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095725"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050187,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Saisai",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

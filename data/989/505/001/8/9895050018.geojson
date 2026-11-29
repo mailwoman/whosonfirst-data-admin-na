@@ -9,6 +9,18 @@
     "geom:bbox":"16.72431,-18.13844,16.72431,-18.13844",
     "geom:latitude":-18.13844,
     "geom:longitude":16.72431,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Onambiga",
+    "gn:country_code":"NA",
+    "gn:dem":1122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908444,
+    "gn:latitude":-18.13844,
+    "gn:longitude":16.72431,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Onambiga",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785079 (Engodi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050018,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Onambiga",
     "wof:parent_id":1108785079,
     "wof:placetype":"locality",

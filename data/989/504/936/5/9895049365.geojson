@@ -9,6 +9,18 @@
     "geom:bbox":"14.41436,-18.44877,14.41436,-18.44877",
     "geom:latitude":-18.44877,
     "geom:longitude":14.41436,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Onyekakowa",
+    "gn:country_code":"NA",
+    "gn:dem":1184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354103,
+    "gn:latitude":-18.44877,
+    "gn:longitude":14.41436,
+    "gn:modification_date":"2024-05-14",
+    "gn:name":"Onyekakowa",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421172943 (Ruacana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354103: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354103"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049365,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Onyekakowa",
     "wof:parent_id":421172943,
     "wof:placetype":"locality",

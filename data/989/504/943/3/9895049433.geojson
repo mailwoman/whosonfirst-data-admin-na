@@ -9,6 +9,18 @@
     "geom:bbox":"16.13943,-17.74194,16.13943,-17.74194",
     "geom:latitude":-17.74194,
     "geom:longitude":16.13943,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Ongula",
+    "gn:country_code":"NA",
+    "gn:dem":1083,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12470385,
+    "gn:latitude":-17.74194,
+    "gn:longitude":16.13943,
+    "gn:modification_date":"2022-05-22",
+    "gn:name":"Ongula",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785145 (Omulonga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12470385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12470385"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049433,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ongula",
     "wof:parent_id":1108785145,
     "wof:placetype":"locality",

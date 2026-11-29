@@ -9,6 +9,18 @@
     "geom:bbox":"17.01511,-22.50084,17.01511,-22.50084",
     "geom:latitude":-22.50084,
     "geom:longitude":17.01511,
+    "gn:admin1_code":"21",
+    "gn:asciiname":"Havana",
+    "gn:country_code":"NA",
+    "gn:dem":1579,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233359,
+    "gn:latitude":-22.50084,
+    "gn:longitude":17.01511,
+    "gn:modification_date":"2021-05-06",
+    "gn:name":"Havana",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785207 (Wanaheda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233359"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049421,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Havana",
     "wof:parent_id":1108785207,
     "wof:placetype":"locality",

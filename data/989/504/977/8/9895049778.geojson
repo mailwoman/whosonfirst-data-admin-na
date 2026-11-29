@@ -9,6 +9,18 @@
     "geom:bbox":"15.99034,-17.92931,15.99034,-17.92931",
     "geom:latitude":-17.92931,
     "geom:longitude":15.99034,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Oluno",
+    "gn:country_code":"NA",
+    "gn:dem":1081,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908035,
+    "gn:latitude":-17.92931,
+    "gn:longitude":15.99034,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Oluno",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785153 (Ondangwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908035: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908035"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049778,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oluno",
     "wof:parent_id":1108785153,
     "wof:placetype":"locality",

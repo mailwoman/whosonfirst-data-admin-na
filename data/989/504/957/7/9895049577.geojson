@@ -9,6 +9,18 @@
     "geom:bbox":"18.20071,-21.02091,18.20071,-21.02091",
     "geom:latitude":-21.02091,
     "geom:longitude":18.20071,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Okatupapa",
+    "gn:country_code":"NA",
+    "gn:dem":1444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12724407,
+    "gn:latitude":-21.02091,
+    "gn:longitude":18.20071,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Okatupapa",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785125 (Okakarara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12724407: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12724407"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049577,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okatupapa",
     "wof:parent_id":1108785125,
     "wof:placetype":"locality",
