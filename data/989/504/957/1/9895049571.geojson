@@ -9,6 +9,18 @@
     "geom:bbox":"19.48478,-21.56638,19.48478,-21.56638",
     "geom:latitude":-21.56638,
     "geom:longitude":19.48478,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Orakavena",
+    "gn:country_code":"NA",
+    "gn:dem":1386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12723933,
+    "gn:latitude":-21.56638,
+    "gn:longitude":19.48478,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Orakavena",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785083 (Epukiro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12723933: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12723933"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049571,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Orakavena",
     "wof:parent_id":1108785083,
     "wof:placetype":"locality",

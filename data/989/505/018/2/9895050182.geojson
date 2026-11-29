@@ -9,6 +9,18 @@
     "geom:bbox":"25.10166,-17.76275,25.10166,-17.76275",
     "geom:latitude":-17.76275,
     "geom:longitude":25.10166,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"SambaMakoma",
+    "gn:country_code":"NA",
+    "gn:dem":875,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095718,
+    "gn:latitude":-17.76275,
+    "gn:longitude":25.10166,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Samba Makoma",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095718: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095718"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050182,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Samba Makoma",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

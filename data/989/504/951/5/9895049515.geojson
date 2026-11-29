@@ -9,6 +9,18 @@
     "geom:bbox":"17.73574,-24.94485,17.73574,-24.94485",
     "geom:latitude":-24.94485,
     "geom:longitude":17.73574,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"RobynBuitePost",
+    "gn:country_code":"NA",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12538051,
+    "gn:latitude":-24.94485,
+    "gn:longitude":17.73574,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Robyn Buite Post",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170191 (Gibeon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12538051: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12538051"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049515,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Robyn Buite Post",
     "wof:parent_id":421170191,
     "wof:placetype":"locality",

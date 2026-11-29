@@ -9,6 +9,18 @@
     "geom:bbox":"14.7096,-20.51664,14.7096,-20.51664",
     "geom:latitude":-20.51664,
     "geom:longitude":14.7096,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Dagbreek",
+    "gn:country_code":"NA",
+    "gn:dem":841,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12784347,
+    "gn:latitude":-20.51664,
+    "gn:longitude":14.7096,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Dagbreek",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421202645 (Khorixas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12784347: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12784347"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049635,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Dagbreek",
     "wof:parent_id":421202645,
     "wof:placetype":"locality",

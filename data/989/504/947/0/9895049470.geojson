@@ -9,6 +9,18 @@
     "geom:bbox":"19.07707,-27.87031,19.07707,-27.87031",
     "geom:latitude":-27.87031,
     "geom:longitude":19.07707,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"NoibisOos",
+    "gn:country_code":"NA",
+    "gn:dem":928,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12527703,
+    "gn:latitude":-27.87031,
+    "gn:longitude":19.07707,
+    "gn:modification_date":"2023-05-13",
+    "gn:name":"Noibis Oos",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12527703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12527703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049470,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Noibis Oos",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

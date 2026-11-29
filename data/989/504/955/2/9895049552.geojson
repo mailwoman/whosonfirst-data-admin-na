@@ -9,6 +9,18 @@
     "geom:bbox":"16.89827,-22.05021,16.89827,-22.05021",
     "geom:latitude":-22.05021,
     "geom:longitude":16.89827,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Grootpad",
+    "gn:country_code":"NA",
+    "gn:dem":1269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12693739,
+    "gn:latitude":-22.05021,
+    "gn:longitude":16.89827,
+    "gn:modification_date":"2024-01-11",
+    "gn:name":"Grootpad",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421201551 (Okahandja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12693739: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12693739"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049552,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Grootpad",
     "wof:parent_id":421201551,
     "wof:placetype":"locality",

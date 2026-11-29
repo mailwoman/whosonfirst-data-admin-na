@@ -9,6 +9,18 @@
     "geom:bbox":"15.35661,-17.65736,15.35661,-17.65736",
     "geom:latitude":-17.65736,
     "geom:longitude":15.35661,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Oshitutuma",
+    "gn:country_code":"NA",
+    "gn:dem":1092,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455306,
+    "gn:latitude":-17.65736,
+    "gn:longitude":15.35661,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Oshitutuma",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785175 (Oshikuku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455306"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050221,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oshitutuma",
     "wof:parent_id":1108785175,
     "wof:placetype":"locality",

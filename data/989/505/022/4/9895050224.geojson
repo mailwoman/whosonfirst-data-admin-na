@@ -9,6 +9,18 @@
     "geom:bbox":"16.45808,-18.30223,16.45808,-18.30223",
     "geom:latitude":-18.30223,
     "geom:longitude":16.45808,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Oshifukwa",
+    "gn:country_code":"NA",
+    "gn:dem":1101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455310,
+    "gn:latitude":-18.30223,
+    "gn:longitude":16.45808,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Oshifukwa",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186335 (Omuthiyagwipundi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455310"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050224,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oshifukwa",
     "wof:parent_id":421186335,
     "wof:placetype":"locality",

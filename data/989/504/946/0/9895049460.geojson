@@ -9,6 +9,18 @@
     "geom:bbox":"18.6874,-28.01257,18.6874,-28.01257",
     "geom:latitude":-28.01257,
     "geom:longitude":18.6874,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Ubib",
+    "gn:country_code":"NA",
+    "gn:dem":940,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12521951,
+    "gn:latitude":-28.01257,
+    "gn:longitude":18.6874,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Ubib",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12521951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12521951"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049460,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ubib",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

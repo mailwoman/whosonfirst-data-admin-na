@@ -9,6 +9,18 @@
     "geom:bbox":"16.63822,-20.86149,16.63822,-20.86149",
     "geom:latitude":-20.86149,
     "geom:longitude":16.63822,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Okonjima",
+    "gn:country_code":"NA",
+    "gn:dem":1644,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12770094,
+    "gn:latitude":-20.86149,
+    "gn:longitude":16.63822,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Okonjima",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421166795 (Omatako), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12770094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12770094"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049623,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okonjima",
     "wof:parent_id":421166795,
     "wof:placetype":"locality",

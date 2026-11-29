@@ -9,6 +9,18 @@
     "geom:bbox":"17.53431,-20.65446,17.53431,-20.65446",
     "geom:latitude":-20.65446,
     "geom:longitude":17.53431,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"OmbuYondjupa",
+    "gn:country_code":"NA",
+    "gn:dem":1321,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12761861,
+    "gn:latitude":-20.65446,
+    "gn:longitude":17.53431,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Ombu Yondjupa",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785125 (Okakarara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12761861: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12761861"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049614,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ombu Yondjupa",
     "wof:parent_id":1108785125,
     "wof:placetype":"locality",

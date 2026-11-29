@@ -9,6 +9,18 @@
     "geom:bbox":"17.98982,-23.5292,17.98982,-23.5292",
     "geom:latitude":-23.5292,
     "geom:longitude":17.98982,
+    "gn:admin1_code":"21",
+    "gn:asciiname":"Rheinplatz",
+    "gn:country_code":"NA",
+    "gn:dem":1328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12654004,
+    "gn:latitude":-23.5292,
+    "gn:longitude":17.98982,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Rheinplatz",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186215 (Windhoek Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12654004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12654004"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049540,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Rheinplatz",
     "wof:parent_id":421186215,
     "wof:placetype":"locality",

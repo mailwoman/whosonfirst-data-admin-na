@@ -9,6 +9,18 @@
     "geom:bbox":"18.24209,-26.26188,18.24209,-26.26188",
     "geom:latitude":-26.26188,
     "geom:longitude":18.24209,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"KameelRivier",
+    "gn:country_code":"NA",
+    "gn:dem":1099,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536423,
+    "gn:latitude":-26.26188,
+    "gn:longitude":18.24209,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Kameel Rivier",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421204103 (Keetmanshoop Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536423"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049499,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kameel Rivier",
     "wof:parent_id":421204103,
     "wof:placetype":"locality",

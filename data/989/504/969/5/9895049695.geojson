@@ -9,6 +9,18 @@
     "geom:bbox":"17.23041,-18.43719,17.23041,-18.43719",
     "geom:latitude":-18.43719,
     "geom:longitude":17.23041,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Andoni",
+    "gn:country_code":"NA",
+    "gn:dem":1121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12843273,
+    "gn:latitude":-18.43719,
+    "gn:longitude":17.23041,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Andoni",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183951 (Guinas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12843273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12843273"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049695,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Andoni",
     "wof:parent_id":421183951,
     "wof:placetype":"locality",

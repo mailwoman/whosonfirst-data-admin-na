@@ -9,6 +9,18 @@
     "geom:bbox":"19.03854,-21.33963,19.03854,-21.33963",
     "geom:latitude":-21.33963,
     "geom:longitude":19.03854,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Otjimanahakane",
+    "gn:country_code":"NA",
+    "gn:dem":1462,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12723908,
+    "gn:latitude":-21.33963,
+    "gn:longitude":19.03854,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Otjimanahakane",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785181 (Otjinene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12723908: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12723908"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049564,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Otjimanahakane",
     "wof:parent_id":1108785181,
     "wof:placetype":"locality",

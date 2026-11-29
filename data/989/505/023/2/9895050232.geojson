@@ -9,6 +9,18 @@
     "geom:bbox":"23.91028,-17.74613,23.91028,-17.74613",
     "geom:latitude":-17.74613,
     "geom:longitude":23.91028,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Sikubi",
+    "gn:country_code":"NA",
+    "gn:dem":966,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455737,
+    "gn:latitude":-17.74613,
+    "gn:longitude":23.91028,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sikubi",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199731 (Sibinda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455737"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050232,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Sikubi",
     "wof:parent_id":421199731,
     "wof:placetype":"locality",

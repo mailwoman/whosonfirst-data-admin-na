@@ -9,6 +9,18 @@
     "geom:bbox":"18.72152,-27.85236,18.72152,-27.85236",
     "geom:latitude":-27.85236,
     "geom:longitude":18.72152,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"SpesBona",
+    "gn:country_code":"NA",
+    "gn:dem":1007,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519860,
+    "gn:latitude":-27.85236,
+    "gn:longitude":18.72152,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Spes Bona",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519860"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049438,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Spes Bona",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

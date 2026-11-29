@@ -9,6 +9,18 @@
     "geom:bbox":"19.90872,-18.12863,19.90872,-18.12863",
     "geom:latitude":-18.12863,
     "geom:longitude":19.90872,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Likwaterera",
+    "gn:country_code":"NA",
+    "gn:dem":1109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12949524,
+    "gn:latitude":-18.12863,
+    "gn:longitude":19.90872,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Likwaterera",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785189 (Rundu Rural East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12949524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12949524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050108,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Likwaterera",
     "wof:parent_id":1108785189,
     "wof:placetype":"locality",

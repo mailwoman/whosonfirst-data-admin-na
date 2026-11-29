@@ -9,6 +9,18 @@
     "geom:bbox":"15.57311,-21.95562,15.57311,-21.95562",
     "geom:latitude":-21.95562,
     "geom:longitude":15.57311,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"GoabebDairy",
+    "gn:country_code":"NA",
+    "gn:dem":863,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12727326,
+    "gn:latitude":-21.95562,
+    "gn:longitude":15.57311,
+    "gn:modification_date":"2024-02-10",
+    "gn:name":"Goabeb Dairy",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186173 (Karibib), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12727326: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12727326"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049586,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Goabeb Dairy",
     "wof:parent_id":421186173,
     "wof:placetype":"locality",

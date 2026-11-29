@@ -9,6 +9,18 @@
     "geom:bbox":"15.72684,-17.65384,15.72684,-17.65384",
     "geom:latitude":-17.65384,
     "geom:longitude":15.72684,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Onanhadi",
+    "gn:country_code":"NA",
+    "gn:dem":1090,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908186,
+    "gn:latitude":-17.65384,
+    "gn:longitude":15.72684,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Onanhadi",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785075 (Endola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908186"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049913,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Onanhadi",
     "wof:parent_id":1108785075,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.8488,-17.63647,15.8488,-17.63647",
     "geom:latitude":-17.63647,
     "geom:longitude":15.8488,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Orlamutanda",
+    "gn:country_code":"NA",
+    "gn:dem":1089,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907971,
+    "gn:latitude":-17.63647,
+    "gn:longitude":15.8488,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Orlamutanda",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785075 (Endola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907971"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049720,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Orlamutanda",
     "wof:parent_id":1108785075,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"24.80526,-17.70807,24.80526,-17.70807",
     "geom:latitude":-17.70807,
     "geom:longitude":24.80526,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Mutwalwizi",
+    "gn:country_code":"NA",
+    "gn:dem":723,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095729,
+    "gn:latitude":-17.70807,
+    "gn:longitude":24.80526,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Mutwalwizi",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785089 (Kabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095729"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050191,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Mutwalwizi",
     "wof:parent_id":1108785089,
     "wof:placetype":"locality",

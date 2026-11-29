@@ -9,6 +9,18 @@
     "geom:bbox":"18.49574,-26.3556,18.49574,-26.3556",
     "geom:latitude":-26.3556,
     "geom:longitude":18.49574,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Nuwemore",
+    "gn:country_code":"NA",
+    "gn:dem":1145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12536422,
+    "gn:latitude":-26.3556,
+    "gn:longitude":18.49574,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Nuwemore",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421204103 (Keetmanshoop Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12536422: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12536422"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049498,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Nuwemore",
     "wof:parent_id":421204103,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"19.68489,-17.9189,19.68489,-17.9189",
     "geom:latitude":-17.9189,
     "geom:longitude":19.68489,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Nakazaza",
+    "gn:country_code":"NA",
+    "gn:dem":1107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455703,
+    "gn:latitude":-17.9189,
+    "gn:longitude":19.68489,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Nakazaza",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785095 (Kapako), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050231,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Nakazaza",
     "wof:parent_id":1108785095,
     "wof:placetype":"locality",

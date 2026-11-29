@@ -9,6 +9,18 @@
     "geom:bbox":"24.29461,-17.66991,24.29461,-17.66991",
     "geom:latitude":-17.66991,
     "geom:longitude":24.29461,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Gunkwe",
+    "gn:country_code":"NA",
+    "gn:dem":915,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456126,
+    "gn:latitude":-17.66991,
+    "gn:longitude":24.29461,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Gunkwe",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199941 (Katima Muliro Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456126: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456126"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050235,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Gunkwe",
     "wof:parent_id":421199941,
     "wof:placetype":"locality",

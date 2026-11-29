@@ -9,6 +9,18 @@
     "geom:bbox":"15.7276,-17.91013,15.7276,-17.91013",
     "geom:latitude":-17.91013,
     "geom:longitude":15.7276,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Ompundia",
+    "gn:country_code":"NA",
+    "gn:dem":1085,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354428,
+    "gn:latitude":-17.91013,
+    "gn:longitude":15.7276,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Ompundia",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785169 (Oshakati East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049373,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ompundia",
     "wof:parent_id":1108785169,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"17.10007,-20.64662,17.10007,-20.64662",
     "geom:latitude":-20.64662,
     "geom:longitude":17.10007,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Okosongomingo",
+    "gn:country_code":"NA",
+    "gn:dem":1455,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12761883,
+    "gn:latitude":-20.64662,
+    "gn:longitude":17.10007,
+    "gn:modification_date":"2024-04-23",
+    "gn:name":"Okosongomingo",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421166795 (Omatako), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12761883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12761883"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049616,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okosongomingo",
     "wof:parent_id":421166795,
     "wof:placetype":"locality",

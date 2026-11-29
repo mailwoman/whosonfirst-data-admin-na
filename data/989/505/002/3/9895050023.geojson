@@ -9,6 +9,18 @@
     "geom:bbox":"13.54753,-17.48794,13.54753,-17.48794",
     "geom:latitude":-17.48794,
     "geom:longitude":13.54753,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Otjikoyo",
+    "gn:country_code":"NA",
+    "gn:dem":1023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908540,
+    "gn:latitude":-17.48794,
+    "gn:longitude":13.54753,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Otjikoyo",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421170307 (Epupa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908540: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908540"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050023,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Otjikoyo",
     "wof:parent_id":421170307,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.53722,-20.64806,15.53722,-20.64806",
     "geom:latitude":-20.64806,
     "geom:longitude":15.53722,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Ozongaka",
+    "gn:country_code":"NA",
+    "gn:dem":990,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12816893,
+    "gn:latitude":-20.64806,
+    "gn:longitude":15.53722,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Ozongaka",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175611 (Daures), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12816893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12816893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049691,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ozongaka",
     "wof:parent_id":421175611,
     "wof:placetype":"locality",

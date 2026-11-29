@@ -9,6 +9,18 @@
     "geom:bbox":"23.96231,-17.73519,23.96231,-17.73519",
     "geom:latitude":-17.73519,
     "geom:longitude":23.96231,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Kaenda",
+    "gn:country_code":"NA",
+    "gn:dem":961,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037539,
+    "gn:latitude":-17.73519,
+    "gn:longitude":23.96231,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Kaenda",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199731 (Sibinda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037539: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037539"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050120,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kaenda",
     "wof:parent_id":421199731,
     "wof:placetype":"locality",

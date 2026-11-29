@@ -9,6 +9,18 @@
     "geom:bbox":"15.916,-17.791,15.916,-17.791",
     "geom:latitude":-17.791,
     "geom:longitude":15.916,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Okaku",
+    "gn:country_code":"NA",
+    "gn:dem":1095,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354868,
+    "gn:latitude":-17.791,
+    "gn:longitude":15.916,
+    "gn:modification_date":"2024-02-21",
+    "gn:name":"Okaku",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785127 (Okaku), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354868: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354868"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049380,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okaku",
     "wof:parent_id":1108785127,
     "wof:placetype":"locality",

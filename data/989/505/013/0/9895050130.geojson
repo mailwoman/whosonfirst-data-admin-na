@@ -9,6 +9,18 @@
     "geom:bbox":"20.42777,-21.8203,20.42777,-21.8203",
     "geom:latitude":-21.8203,
     "geom:longitude":20.42777,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Okoutjove",
+    "gn:country_code":"NA",
+    "gn:dem":1251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037555,
+    "gn:latitude":-21.8203,
+    "gn:longitude":20.42777,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Okoutjove",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785183 (Otjombinde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037555: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037555"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050130,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okoutjove",
     "wof:parent_id":1108785183,
     "wof:placetype":"locality",

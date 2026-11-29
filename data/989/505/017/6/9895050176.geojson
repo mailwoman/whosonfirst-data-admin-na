@@ -9,6 +9,18 @@
     "geom:bbox":"24.26718,-17.55343,24.26718,-17.55343",
     "geom:latitude":-17.55343,
     "geom:longitude":24.26718,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Katounyana",
+    "gn:country_code":"NA",
+    "gn:dem":937,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095709,
+    "gn:latitude":-17.55343,
+    "gn:longitude":24.26718,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Katounyana",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199941 (Katima Muliro Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095709"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050176,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Katounyana",
     "wof:parent_id":421199941,
     "wof:placetype":"locality",

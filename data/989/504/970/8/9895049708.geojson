@@ -9,6 +9,18 @@
     "geom:bbox":"20.01923,-18.20288,20.01923,-18.20288",
     "geom:latitude":-18.20288,
     "geom:longitude":20.01923,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Kamuru",
+    "gn:country_code":"NA",
+    "gn:dem":1102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12905128,
+    "gn:latitude":-18.20288,
+    "gn:longitude":20.01923,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kamuru",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785109 (Mashare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12905128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12905128"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049708,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Kamuru",
     "wof:parent_id":1108785109,
     "wof:placetype":"locality",

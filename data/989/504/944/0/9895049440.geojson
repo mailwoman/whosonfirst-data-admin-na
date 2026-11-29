@@ -9,6 +9,18 @@
     "geom:bbox":"18.69558,-27.94303,18.69558,-27.94303",
     "geom:latitude":-27.94303,
     "geom:longitude":18.69558,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Satco",
+    "gn:country_code":"NA",
+    "gn:dem":994,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519862,
+    "gn:latitude":-27.94303,
+    "gn:longitude":18.69558,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Satco",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519862: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519862"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049440,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Satco",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

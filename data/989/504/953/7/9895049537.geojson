@@ -9,6 +9,18 @@
     "geom:bbox":"19.5308,-23.5331,19.5308,-23.5331",
     "geom:latitude":-23.5331,
     "geom:longitude":19.5308,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Okatangarakomuti",
+    "gn:country_code":"NA",
+    "gn:dem":1256,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606703,
+    "gn:latitude":-23.5331,
+    "gn:longitude":19.5308,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Okatangarakomuti",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785063 (Aminius), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049537,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Okatangarakomuti",
     "wof:parent_id":1108785063,
     "wof:placetype":"locality",

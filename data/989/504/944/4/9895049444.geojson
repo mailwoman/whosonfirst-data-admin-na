@@ -9,6 +9,18 @@
     "geom:bbox":"18.63388,-27.63821,18.63388,-27.63821",
     "geom:latitude":-27.63821,
     "geom:longitude":18.63388,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Goedgevonden",
+    "gn:country_code":"NA",
+    "gn:dem":1203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519872,
+    "gn:latitude":-27.63821,
+    "gn:longitude":18.63388,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Goedgevonden",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519872: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519872"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049444,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Goedgevonden",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

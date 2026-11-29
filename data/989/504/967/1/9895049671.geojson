@@ -9,6 +9,18 @@
     "geom:bbox":"13.72348,-18.62664,13.72348,-18.62664",
     "geom:latitude":-18.62664,
     "geom:longitude":13.72348,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Omao",
+    "gn:country_code":"NA",
+    "gn:dem":1452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12806813,
+    "gn:latitude":-18.62664,
+    "gn:longitude":13.72348,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Omao",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186343 (Opuwo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12806813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12806813"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049671,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Omao",
     "wof:parent_id":421186343,
     "wof:placetype":"locality",

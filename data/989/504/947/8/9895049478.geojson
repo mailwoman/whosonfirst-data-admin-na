@@ -9,6 +9,18 @@
     "geom:bbox":"18.17621,-27.425,18.17621,-27.425",
     "geom:latitude":-27.425,
     "geom:longitude":18.17621,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Grundorn",
+    "gn:country_code":"NA",
+    "gn:dem":1000,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12530753,
+    "gn:latitude":-27.425,
+    "gn:longitude":18.17621,
+    "gn:modification_date":"2023-05-13",
+    "gn:name":"Gr\u00fcndorn",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421204103 (Keetmanshoop Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12530753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12530753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049478,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Gr\u00fcndorn",
     "wof:parent_id":421204103,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.89576,-17.94924,15.89576,-17.94924",
     "geom:latitude":-17.94924,
     "geom:longitude":15.89576,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Oshikweyo",
+    "gn:country_code":"NA",
+    "gn:dem":1087,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907982,
+    "gn:latitude":-17.94924,
+    "gn:longitude":15.89576,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Oshikweyo",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183085 (Uukwiyu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907982: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907982"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049730,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oshikweyo",
     "wof:parent_id":421183085,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"24.6675,-17.81731,24.6675,-17.81731",
     "geom:latitude":-17.81731,
     "geom:longitude":24.6675,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Izimwe",
+    "gn:country_code":"NA",
+    "gn:dem":952,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13095712,
+    "gn:latitude":-17.81731,
+    "gn:longitude":24.6675,
+    "gn:modification_date":"2024-09-13",
+    "gn:name":"Izimwe",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421199941 (Katima Muliro Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13095712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13095712"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050179,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Izimwe",
     "wof:parent_id":421199941,
     "wof:placetype":"locality",

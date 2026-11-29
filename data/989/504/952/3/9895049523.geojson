@@ -9,6 +9,18 @@
     "geom:bbox":"18.77334,-24.82019,18.77334,-24.82019",
     "geom:latitude":-24.82019,
     "geom:longitude":18.77334,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Zonderput",
+    "gn:country_code":"NA",
+    "gn:dem":1132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12538254,
+    "gn:latitude":-24.82019,
+    "gn:longitude":18.77334,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Zonderput",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186223 (Mariental Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12538254: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12538254"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049523,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Zonderput",
     "wof:parent_id":421186223,
     "wof:placetype":"locality",

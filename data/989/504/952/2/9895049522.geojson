@@ -9,6 +9,18 @@
     "geom:bbox":"18.81151,-24.85988,18.81151,-24.85988",
     "geom:latitude":-24.85988,
     "geom:longitude":18.81151,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Nagenoeg",
+    "gn:country_code":"NA",
+    "gn:dem":1131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12538252,
+    "gn:latitude":-24.85988,
+    "gn:longitude":18.81151,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Nagenoeg",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421186223 (Mariental Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12538252: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12538252"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049522,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Nagenoeg",
     "wof:parent_id":421186223,
     "wof:placetype":"locality",

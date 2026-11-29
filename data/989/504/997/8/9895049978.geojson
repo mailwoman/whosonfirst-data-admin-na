@@ -9,6 +9,18 @@
     "geom:bbox":"15.6967,-17.61587,15.6967,-17.61587",
     "geom:latitude":-17.61587,
     "geom:longitude":15.6967,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Epundi",
+    "gn:country_code":"NA",
+    "gn:dem":1089,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908263,
+    "gn:latitude":-17.61587,
+    "gn:longitude":15.6967,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Epundi",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785077 (Engela), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908263"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049978,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Epundi",
     "wof:parent_id":1108785077,
     "wof:placetype":"locality",

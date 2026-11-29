@@ -9,6 +9,18 @@
     "geom:bbox":"19.2533,-27.65074,19.2533,-27.65074",
     "geom:latitude":-27.65074,
     "geom:longitude":19.2533,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"FettkluftWes",
+    "gn:country_code":"NA",
+    "gn:dem":1033,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12527702,
+    "gn:latitude":-27.65074,
+    "gn:longitude":19.2533,
+    "gn:modification_date":"2023-05-13",
+    "gn:name":"Fettkluft Wes",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12527702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12527702"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049469,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Fettkluft Wes",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"18.69479,-27.67272,18.69479,-27.67272",
     "geom:latitude":-27.67272,
     "geom:longitude":18.69479,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Merville",
+    "gn:country_code":"NA",
+    "gn:dem":1167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519874,
+    "gn:latitude":-27.67272,
+    "gn:longitude":18.69479,
+    "gn:modification_date":"2023-04-06",
+    "gn:name":"Merville",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785097 (Karas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519874: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519874"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049446,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Merville",
     "wof:parent_id":1108785097,
     "wof:placetype":"locality",

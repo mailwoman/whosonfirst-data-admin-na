@@ -9,6 +9,18 @@
     "geom:bbox":"20.99058,-21.80637,20.99058,-21.80637",
     "geom:latitude":-21.80637,
     "geom:longitude":20.99058,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Leeudrink",
+    "gn:country_code":"NA",
+    "gn:dem":1196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037573,
+    "gn:latitude":-21.80637,
+    "gn:longitude":20.99058,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Leeudrink",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785183 (Otjombinde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037573"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050148,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Leeudrink",
     "wof:parent_id":1108785183,
     "wof:placetype":"locality",

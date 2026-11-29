@@ -9,7 +9,19 @@
     "geom:bbox":"17.21667,-17.56667,17.21667,-17.56667",
     "geom:latitude":-17.56667,
     "geom:longitude":17.21667,
+    "gn:admin1_code":"33",
+    "gn:asciiname":"Ekongo",
+    "gn:country_code":"NA",
+    "gn:dem":1152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3354650,
+    "gn:latitude":-17.56667,
+    "gn:longitude":17.21667,
+    "gn:modification_date":"2024-07-10",
+    "gn:name":"Ekongo",
     "gn:population":2650,
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785137 (Okongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3354650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3354650"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895049376,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ekongo",
     "wof:parent_id":1108785137,
     "wof:placetype":"locality",

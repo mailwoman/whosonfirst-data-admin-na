@@ -9,6 +9,18 @@
     "geom:bbox":"20.04417,-21.98348,20.04417,-21.98348",
     "geom:latitude":-21.98348,
     "geom:longitude":20.04417,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Rooibult",
+    "gn:country_code":"NA",
+    "gn:dem":1349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037575,
+    "gn:latitude":-21.98348,
+    "gn:longitude":20.04417,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Rooibult",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785183 (Otjombinde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037575"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050150,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Rooibult",
     "wof:parent_id":1108785183,
     "wof:placetype":"locality",

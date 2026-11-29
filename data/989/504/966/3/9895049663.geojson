@@ -9,6 +9,18 @@
     "geom:bbox":"18.89188,-19.55393,18.89188,-19.55393",
     "geom:latitude":-19.55393,
     "geom:longitude":18.89188,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Morester",
+    "gn:country_code":"NA",
+    "gn:dem":1171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12791493,
+    "gn:latitude":-19.55393,
+    "gn:longitude":18.89188,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Morester",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785203 (Tsumkwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12791493: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12791493"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049663,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Morester",
     "wof:parent_id":1108785203,
     "wof:placetype":"locality",

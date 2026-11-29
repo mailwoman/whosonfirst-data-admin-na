@@ -9,6 +9,18 @@
     "geom:bbox":"15.11579,-17.98548,15.11579,-17.98548",
     "geom:latitude":-17.98548,
     "geom:longitude":15.11579,
+    "gn:admin1_code":"36",
+    "gn:asciiname":"Onankandja",
+    "gn:country_code":"NA",
+    "gn:dem":1094,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908087,
+    "gn:latitude":-17.98548,
+    "gn:longitude":15.11579,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Onankandja",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785121 (Okahao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908087"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049825,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Onankandja",
     "wof:parent_id":1108785121,
     "wof:placetype":"locality",

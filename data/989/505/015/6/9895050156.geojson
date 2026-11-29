@@ -9,6 +9,18 @@
     "geom:bbox":"20.32031,-17.9821,20.32031,-17.9821",
     "geom:latitude":-17.9821,
     "geom:longitude":20.32031,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Shavivare",
+    "gn:country_code":"NA",
+    "gn:dem":1068,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13043441,
+    "gn:latitude":-17.9821,
+    "gn:longitude":20.32031,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Shavivare",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785109 (Mashare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13043441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13043441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050156,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Shavivare",
     "wof:parent_id":1108785109,
     "wof:placetype":"locality",

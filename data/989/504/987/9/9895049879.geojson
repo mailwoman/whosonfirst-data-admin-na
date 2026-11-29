@@ -9,6 +9,18 @@
     "geom:bbox":"15.91613,-17.98662,15.91613,-17.98662",
     "geom:latitude":-17.98662,
     "geom:longitude":15.91613,
+    "gn:admin1_code":"37",
+    "gn:asciiname":"Ondiikalela",
+    "gn:country_code":"NA",
+    "gn:dem":1078,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908150,
+    "gn:latitude":-17.98662,
+    "gn:longitude":15.91613,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ondiikalela",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421183085 (Uukwiyu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049879,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Ondiikalela",
     "wof:parent_id":421183085,
     "wof:placetype":"locality",

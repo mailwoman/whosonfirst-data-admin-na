@@ -9,6 +9,18 @@
     "geom:bbox":"19.6933,-26.58532,19.6933,-26.58532",
     "geom:latitude":-26.58532,
     "geom:longitude":19.6933,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Toulon",
+    "gn:country_code":"NA",
+    "gn:dem":1003,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12533987,
+    "gn:latitude":-26.58532,
+    "gn:longitude":19.6933,
+    "gn:modification_date":"2023-05-13",
+    "gn:name":"Toulon",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421204103 (Keetmanshoop Rural), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12533987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12533987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049490,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Toulon",
     "wof:parent_id":421204103,
     "wof:placetype":"locality",

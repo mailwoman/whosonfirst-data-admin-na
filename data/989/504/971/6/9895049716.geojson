@@ -9,6 +9,18 @@
     "geom:bbox":"20.393,-18.00833,20.393,-18.00833",
     "geom:latitude":-18.00833,
     "geom:longitude":20.393,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Shandogho",
+    "gn:country_code":"NA",
+    "gn:dem":1032,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12905141,
+    "gn:latitude":-18.00833,
+    "gn:longitude":20.393,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Shandogho",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785109 (Mashare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12905141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12905141"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049716,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Shandogho",
     "wof:parent_id":1108785109,
     "wof:placetype":"locality",

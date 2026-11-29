@@ -9,6 +9,18 @@
     "geom:bbox":"17.02542,-22.50433,17.02542,-22.50433",
     "geom:latitude":-22.50433,
     "geom:longitude":17.02542,
+    "gn:admin1_code":"21",
+    "gn:asciiname":"Oohambo Dha Nehale",
+    "gn:country_code":"NA",
+    "gn:dem":1616,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233358,
+    "gn:latitude":-22.50433,
+    "gn:longitude":17.02542,
+    "gn:modification_date":"2021-05-06",
+    "gn:name":"Oohambo Dha Nehale",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108785111 (Moses Garoeb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233358"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049420,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Oohambo Dha Nehale",
     "wof:parent_id":1108785111,
     "wof:placetype":"locality",

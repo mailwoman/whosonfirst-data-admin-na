@@ -9,6 +9,18 @@
     "geom:bbox":"17.39205,-25.58105,17.39205,-25.58105",
     "geom:latitude":-25.58105,
     "geom:longitude":17.39205,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"EitamubBuitePost",
+    "gn:country_code":"NA",
+    "gn:dem":1134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12556512,
+    "gn:latitude":-25.58105,
+    "gn:longitude":17.39205,
+    "gn:modification_date":"2023-08-16",
+    "gn:name":"Eitamub Buite Post",
+    "gn:timezone":"Africa/Windhoek",
     "iso:country":"NA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421175621 (Berseba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12556512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12556512"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895049530,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932972,
     "wof:name":"Eitamub Buite Post",
     "wof:parent_id":421175621,
     "wof:placetype":"locality",
